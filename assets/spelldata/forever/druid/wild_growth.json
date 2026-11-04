@@ -18,7 +18,7 @@
 			"level":40,
 			"cost":550,
 			"range":40,
-			"baseCastTime":0,
+			"baseCastTime":3,
 			"amountTargets":5,
 			"powerMin":0,
 			"powerMax":0,
@@ -38,7 +38,7 @@
 			"tickFrequency":1,
 			"tickDuration":7,
 			"tickPower":70,
-			"tickTotal":490
+			"tickTotal":493
 		},
 		{	"rank":3,
 			"level":60,
@@ -51,7 +51,7 @@
 			"tickFrequency":1,
 			"tickDuration":7,
 			"tickPower":97,
-			"tickTotal":679
+			"tickTotal":769
 		}
 	]
 }

@@ -1,5 +1,57 @@
 #### Update log
 
+#### 2026-11-04
+Updated Wild Growth and Riptide to align with latest patch changes.
+
+#### 2026-10-12
+Forked and updated for World of Warcraft: Forever. 
+
+Added new calculations for WoW:F Downranking Penalty.
+
+##### Added spells
+* Druid:
+  * Tranquility
+  * Wild Growth
+
+* Priest:
+  * Lesser Heal
+  * Holy Nova
+  * Prayer of Healing
+  * Binding Heal
+  * Penance
+
+* Shaman:
+  * Riptide
+ 
+##### Talent changes
+* Druid:
+  * Removed Improved Healing Touch, replaced with Naturalist
+  * Removed Moonglow, now only affects damaging spells
+  * Added Genesis
+  * Added Nature's Majesty
+  * Added Nature's Splendor
+  * Added Gift of the Earthmother
+
+* Priest:
+  * Added Twin Disciplines
+  * Added Renewed Hope
+  * Mental Agility changed from 5 to 3 points
+  * Spiritual Healing changed from 5 to 3 points
+
+* Shaman:
+  * Added Healing Way
+
+#### Buff Changes
+* Druid:
+  * Added Nature's Grace
+
+* Priest:
+  * Added Weakened Soul
+
+* Shaman:
+  * Added Riptide
+  * Removed Healing Way
+
 #### 2024-12-05
 * Re-wrote site to be static and hostable by GitHub Pages (only Classic version available now, tbc and wotlk are not)
 

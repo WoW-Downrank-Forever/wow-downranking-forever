@@ -38,6 +38,9 @@ Currently supported spells:
 
 #### Update log
 
+#### 2026-11-04
+Updated Wild Growth and Riptide to align with latest patch changes.
+
 #### 2026-10-12
 Forked and updated for World of Warcraft: Forever. 
 
@@ -86,22 +89,6 @@ Added new calculations for WoW:F Downranking Penalty.
 * Shaman:
   * Added Riptide
   * Removed Healing Way
-
-#### 2024-12-05
-* Rewrote site to be static and hostable by GitHub Pages (only Classic version available now, tbc and wotlk are not)
-
-#### 2022-08-27
-* Added page for Wrath of the Lich King.
-* Click the tips to see a new one!
-* Improved some footer styling.
-
-#### 2022-01-13
-* Center allignment of tooltips while browsing on mobile devices for smoother user experience.
-* Fix typo in tooltip for Shaman Ten Storms 3p buff.
-
-#### 2021-12-11
-* Paladin talent Illumination changed to only refund 60% of mana (previously 100%) in TBC as of patch 2.1.0. Thanks Hulio225 for pointing this out!
-
 
 #### For older entries see full log here: [Complete update log](update_log.md)
 

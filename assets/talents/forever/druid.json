@@ -5,7 +5,7 @@
 			"name":"naturalist",
 			"maxRank":5,
 			"castReduction":0.1,
-			"increasedDamage": 1,
+			"increasedDamage": 2,
 			"description":"Reduces the cast time of your Healing Touch spell by ${castReduction} sec and increases all damage you deal by ${increasedDamage}%.",
 			"image":"healing_touch.jpg",
 			"affectedSpells": [
@@ -89,18 +89,6 @@
 			"affectedSpells": [
 				"Regrowth",
 				"Rejuvenation"
-			]
-		},
-		{
-			"name":"gift_of_the_earthmother",
-			"maxRank":1,
-			"rankIncrement":0.5,
-			"description":"Reduces the global cooldown by ${rankIncrement} seconds on your Rejuvenation, Swiftmend, and Wild Growth spells.",
-			"image":"gift_of_the_earthmother.jpg",
-			"affectedSpells": [
-				"Rejuvenation",
-				"Wild Growth",
-				"Swiftmend"
 			]
 		}
 	]

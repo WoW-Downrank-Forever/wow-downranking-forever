@@ -389,14 +389,6 @@ function getTalentCastTimeReduction(className, spellName, spellType){
 					return data.rankIncrement * rank * getEffectiveCritChance(className, spellName, spellType)/100;
 				}
 			}
-			talent = getTalentByName('gift_of_the_earthmother');
-			if(talent.length > 0) {
-				data = talent.data("talent");
-				if(isAffected(spellName, spellType, data)){
-					rank = talent.data("current-rank");
-					return data.rankIncrement * rank;
-				}
-			}
 			return 0;
 		case "paladin":
 			talent = getTalentByName('light-s_grace');
